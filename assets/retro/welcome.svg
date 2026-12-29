@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230">
+  <rect width="800" height="230" fill="#008080"/>
+  <rect x="40" y="20" width="720" height="190" fill="#c0c0c0" stroke="#fff" stroke-width="2"/>
+  <rect x="42" y="22" width="716" height="26" fill="#000080"/>
+  <text x="54" y="41" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#fff">Bem-vindo ao perfil de Gustavo Nery</text>
+  <rect x="722" y="26" width="30" height="18" fill="#c0c0c0" stroke="#000"/><text x="731" y="40" font-family="Arial" font-size="13" font-weight="bold">X</text>
+  <text x="400" y="105" text-anchor="middle" font-family="Courier New, monospace" font-size="38" font-weight="bold" fill="#000080">GUSTAVO NERY</text>
+  <text x="400" y="140" text-anchor="middle" font-family="Courier New, monospace" font-size="18" fill="#000">Dev Full Cycle · IA · RPA · SaaS</text>
+  <g font-family="Courier New, monospace" font-size="15" fill="#fff"><text x="400" y="178" text-anchor="middle" fill="#800000">
+    <tspan>Loading</tspan><tspan>.<animate attributeName="opacity" values="0;1;1;1" dur="1.2s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;1;1" dur="1.2s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;0;1" dur="1.2s" repeatCount="indefinite"/></tspan>
+  </text></g>
+  <rect x="300" y="188" width="200" height="12" fill="#fff" stroke="#808080"/>
+  <rect x="302" y="190" width="0" height="8" fill="#000080"><animate attributeName="width" values="0;196" dur="3s" repeatCount="indefinite"/></rect>
+</svg>

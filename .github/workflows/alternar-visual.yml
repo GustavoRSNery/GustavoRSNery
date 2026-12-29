@@ -1,0 +1,30 @@
+name: Alternar visual do perfil
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  alternar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sortear o visual (50% novo, 50% retro)
+        run: |
+          if [ $((RANDOM % 2)) -eq 0 ]; then
+            cp variants/novo.md README.md
+          else
+            cp variants/retro.md README.md
+          fi
+
+      - name: Publicar se mudou
+        run: |
+          git config user.name "GustavoRSNery"
+          git config user.email "gustavorsnery@gmail.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Alterna o visual do perfil" && git push)

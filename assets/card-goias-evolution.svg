@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120">
+  <rect x=".5" y=".5" width="399" height="119" rx="6" fill="#1a1b27" stroke="#2f334d"/>
+  <text x="25" y="38" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#70a5fd">GoiAs Evolution</text>
+  <text x="25" y="64" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#a9b1d6">Site da comunidade GoiAs</text>
+  <text x="25" y="84" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#a9b1d6">Builder e mantenedor</text>
+  <circle cx="28" cy="102" r="5" fill="#f1e05a"/><text x="40" y="106" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#a9b1d6">JavaScript</text>
+</svg>
