@@ -1,7 +1,7 @@
 name: Alternar visual do perfil
 
-# Profissional (novo): das 18h as 7h, horario de Brasilia.
-# Zueira (retro): das 7h as 18h, horario de Brasilia.
+# Professional (novo): das 7h as 18h (horario de trabalho), horario de Brasilia.
+# OldSchool (retro): das 18h as 7h, horario de Brasilia.
 # Brasilia = UTC-3 (sem horario de verao): 07h = 10h UTC e 18h = 21h UTC.
 
 on:
@@ -35,7 +35,7 @@ jobs:
           if [ "$ESCOLHA" = "auto" ]; then
             hora=$(TZ=America/Sao_Paulo date +%H)
             hora=$((10#$hora))
-            if [ "$hora" -ge 7 ] && [ "$hora" -lt 18 ]; then ESCOLHA=retro; else ESCOLHA=novo; fi
+            if [ "$hora" -ge 7 ] && [ "$hora" -lt 18 ]; then ESCOLHA=novo; else ESCOLHA=retro; fi
           fi
           echo "Visual escolhido: $ESCOLHA"
           cp "variants/$ESCOLHA.md" README.md

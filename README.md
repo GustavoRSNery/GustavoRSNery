@@ -1,8 +1,8 @@
 <div align="right">
 
-<a href="https://github.com/GustavoRSNery/GustavoRSNery/blob/main/variants/retro.md"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/btn-ver-zueira.svg" alt="Ver a versão zueira do perfil" /></a>
+<a href="https://github.com/GustavoRSNery/GustavoRSNery/blob/main/variants/retro.md"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/btn-ver-oldschool.svg" alt="Ver a versão OldSchool do perfil" /></a>
 
-<sub>O perfil troca sozinho: profissional das 18h às 7h, zueira das 7h às 18h (horário de Brasília).</sub>
+<sub>O perfil troca sozinho: Professional das 7h às 18h, OldSchool das 18h às 7h (horário de Brasília).</sub>
 
 </div>
 
