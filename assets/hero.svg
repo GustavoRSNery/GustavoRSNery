@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".5" stop-color="#1b1147"/><stop offset="1" stop-color="#0b5d7a"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#58a6ff" stroke-opacity=".08"/></pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#58a6ff" stop-opacity=".35"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="1000" height="300" fill="url(#fade)"/></mask></defs>
+<rect width="1000" height="300" rx="14" fill="url(#bg)"/><rect width="1000" height="300" rx="14" fill="url(#grid)"/>
+<circle cx="170" cy="70" r="170" fill="url(#glow)"><animate attributeName="cx" values="170;260;170" dur="12s" repeatCount="indefinite"/></circle>
+<circle cx="840" cy="230" r="190" fill="url(#glow)"><animate attributeName="cy" values="230;150;230" dur="14s" repeatCount="indefinite"/></circle>
+<g font-family="Fira Code,Consolas,monospace" font-size="13" fill="#58a6ff" mask="url(#m)">
+<text x="351" y="320" opacity=".28">def run():<animate attributeName="y" values="330;-20" dur="16s" begin="-6s" repeatCount="indefinite"/></text>
+<text x="686" y="320" opacity=".28">  agents.start()<animate attributeName="y" values="330;-20" dur="14s" begin="-1s" repeatCount="indefinite"/></text>
+<text x="860" y="320" opacity=".28">await ocr(img)<animate attributeName="y" values="330;-20" dur="22s" begin="-1s" repeatCount="indefinite"/></text>
+<text x="394" y="320" opacity=".28">SELECT * FROM x<animate attributeName="y" values="330;-20" dur="23s" begin="-0s" repeatCount="indefinite"/></text>
+<text x="539" y="320" opacity=".28">yolo.predict(f)<animate attributeName="y" values="330;-20" dur="17s" begin="-0s" repeatCount="indefinite"/></text>
+<text x="108" y="320" opacity=".28">git push<animate attributeName="y" values="330;-20" dur="20s" begin="-6s" repeatCount="indefinite"/></text>
+<text x="91" y="320" opacity=".28">docker up -d<animate attributeName="y" values="330;-20" dur="17s" begin="-1s" repeatCount="indefinite"/></text>
+<text x="584" y="320" opacity=".28">llm.chat(msg)<animate attributeName="y" values="330;-20" dur="20s" begin="-0s" repeatCount="indefinite"/></text>
+<text x="866" y="320" opacity=".28">{ ai: true }<animate attributeName="y" values="330;-20" dur="23s" begin="-1s" repeatCount="indefinite"/></text>
+<text x="248" y="320" opacity=".28">bot.run()<animate attributeName="y" values="330;-20" dur="24s" begin="-10s" repeatCount="indefinite"/></text>
+<text x="616" y="320" opacity=".28">pipeline()<animate attributeName="y" values="330;-20" dur="14s" begin="-9s" repeatCount="indefinite"/></text>
+<text x="619" y="320" opacity=".28">terraform apply<animate attributeName="y" values="330;-20" dur="20s" begin="-0s" repeatCount="indefinite"/></text>
+<text x="246" y="320" opacity=".28">fabric.load()<animate attributeName="y" values="330;-20" dur="14s" begin="-8s" repeatCount="indefinite"/></text>
+<text x="899" y="320" opacity=".28">az login<animate attributeName="y" values="330;-20" dur="16s" begin="-4s" repeatCount="indefinite"/></text>
+<text x="449" y="320" opacity=".28">aws s3 sync<animate attributeName="y" values="330;-20" dur="16s" begin="-8s" repeatCount="indefinite"/></text>
+</g>
+<circle cx="125" cy="162" r="1.7" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.0s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="101" r="1.4" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.6s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="582" cy="35" r="1.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.5s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="442" cy="165" r="1.5" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.8s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="311" cy="132" r="2.1" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.1s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="88" cy="158" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.6s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="299" cy="42" r="1.0" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.3s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="160" cy="255" r="1.5" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.9s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="787" cy="290" r="1.7" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.6s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="353" cy="184" r="1.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.7s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="75" cy="52" r="2.3" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.4s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="67" cy="163" r="1.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.0s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="296" cy="202" r="2.2" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.0s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="368" cy="91" r="1.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.5s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="791" cy="152" r="1.0" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.7s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="943" cy="259" r="0.9" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.3s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="289" cy="75" r="2.1" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.6s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="728" cy="217" r="2.4" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.0s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="985" cy="123" r="1.0" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.5s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="679" cy="124" r="0.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.5s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="274" cy="149" r="0.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.3s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="629" cy="294" r="1.3" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.4s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="978" cy="32" r="1.5" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.6s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="406" cy="208" r="1.4" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.3s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="68" cy="102" r="0.9" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.6s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="117" cy="179" r="1.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.3s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="159" cy="279" r="1.0" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.1s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="77" cy="111" r="1.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.4s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="983" cy="182" r="1.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.4s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="874" cy="254" r="2.4" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.4s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="324" cy="48" r="1.0" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.2s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="495" cy="87" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.6s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="375" cy="80" r="1.9" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.7s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="310" cy="51" r="1.9" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.8s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="935" cy="90" r="1.4" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.7s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="802" cy="262" r="1.3" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.7s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="830" cy="127" r="2.1" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.2s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="209" cy="270" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.2s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="814" cy="148" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.6s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="984" cy="181" r="1.5" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.8s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="982" cy="191" r="0.9" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.3s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="206" cy="177" r="1.1" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.9s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="865" cy="5" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.0s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="859" cy="66" r="2.3" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.3s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="494" cy="96" r="1.5" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.9s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="825" cy="207" r="1.5" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.2s" begin="-0s" repeatCount="indefinite"/></circle>
+<text x="500" y="148" text-anchor="middle" font-family="Fira Code,Consolas,monospace" font-size="68" font-weight="700" fill="#fff" stroke="#58a6ff" stroke-opacity=".35" stroke-width="1">Gustavo Nery</text>
+<text x="500" y="196" text-anchor="middle" font-family="Fira Code,Consolas,monospace" font-size="20" fill="#9ecbff">&gt; Dev Full Cycle<animate attributeName="opacity" values="1;.55;1" dur="2.4s" repeatCount="indefinite"/></text>
+<rect x="180" y="226" width="640" height="2" fill="#58a6ff" fill-opacity=".5"><animate attributeName="width" values="0;640;640;0" keyTimes="0;.4;.8;1" dur="6s" repeatCount="indefinite"/><animate attributeName="x" values="500;180;180;500" keyTimes="0;.4;.8;1" dur="6s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:1b1147,100:0b5d7a&height=260&section=header&text=Gustavo%20Nery&fontSize=64&fontColor=ffffff&fontAlignY=40&animation=fadeIn&stroke=58a6ff&strokeWidth=1" alt="Gustavo Nery" />
+<img src="assets/hero.svg" width="100%" alt="Gustavo Nery" />
 
 <a href="https://github.com/GustavoRSNery"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&height=44&lines=Dev+Full+Cycle;Intelig%C3%AAncia+Artificial+%C2%B7+RPA+%C2%B7+SaaS;Python+%C2%B7+Java+%C2%B7+C%23;AWS+%C2%B7+Azure+%C2%B7+Google+Cloud" alt="Dev Full Cycle · IA · RPA · SaaS" /></a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/gustavorsnery/"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
-<a href="https://www.instagram.com/go.ias/"><img src="https://skillicons.dev/icons?i=instagram" height="44" alt="Instagram da GoiAs" /></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/sant_neri/"><img src="https://skillicons.dev/icons?i=instagram" height="44" alt="Instagram" /></a>&nbsp;&nbsp;
 <a href="https://www.google.com/maps/place/Goi%C3%A2nia,+GO"><img src="assets/localizacao.svg" height="44" alt="Goiânia, GO · Brasil" /></a>
 
 </div>
@@ -58,10 +58,10 @@ arquitetura, automatizar e colocar no ar. Trabalho com **IA, RPA e SaaS**, princ
 
 <div align="center">
 
-<a href="https://github.com/GustavoRSNery/financas-pessoais"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GustavoRSNery&repo=financas-pessoais&theme=tokyonight&hide_border=true" alt="financas-pessoais" /></a>
-<a href="https://github.com/GustavoRSNery/evolution"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GustavoRSNery&repo=evolution&theme=tokyonight&hide_border=true" alt="evolution" /></a>
+<a href="https://github.com/GustavoRSNery/financas-pessoais"><img src="https://opengraph.githubassets.com/1/GustavoRSNery/financas-pessoais" width="380" alt="financas-pessoais" /></a>
+<a href="https://github.com/GustavoRSNery/evolution"><img src="https://opengraph.githubassets.com/1/GustavoRSNery/evolution" width="380" alt="evolution" /></a>
 <a href="https://www.linkedin.com/company/go.ias/posts/"><img src="assets/card-goias-evolution.svg" alt="GoiAs Evolution" /></a>
-<a href="https://github.com/GustavoRSNery/lib_monday_api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GustavoRSNery&repo=lib_monday_api&theme=tokyonight&hide_border=true" alt="lib_monday_api" /></a>
+<a href="https://github.com/GustavoRSNery/lib_monday_api"><img src="https://opengraph.githubassets.com/1/GustavoRSNery/lib_monday_api" width="380" alt="lib_monday_api" /></a>
 
 </div>
 
@@ -72,15 +72,15 @@ arquitetura, automatizar e colocar no ar. Trabalho com **IA, RPA e SaaS**, princ
 
 <div align="center">
 
-<a href="https://github.com/kunchenguid/firstmate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kunchenguid&repo=firstmate&theme=tokyonight&hide_border=true" alt="firstmate" /></a>
-<a href="https://github.com/herdrdev/herdr"><img src="https://github-readme-stats.vercel.app/api/pin/?username=herdrdev&repo=herdr&theme=tokyonight&hide_border=true" alt="herdr" /></a>
-<a href="https://github.com/Rede-Especialistas/rustyfiles"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rede-Especialistas&repo=rustyfiles&theme=tokyonight&hide_border=true" alt="rustyfiles" /></a>
-<a href="https://github.com/Rede-Especialistas/rustyfiles-inalterm"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rede-Especialistas&repo=rustyfiles-inalterm&theme=tokyonight&hide_border=true" alt="rustyfiles-inalterm" /></a>
-<a href="https://github.com/Rede-Especialistas/rustyfiles-hyperdownload"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rede-Especialistas&repo=rustyfiles-hyperdownload&theme=tokyonight&hide_border=true" alt="rustyfiles-hyperdownload" /></a>
-<a href="https://github.com/ollama/ollama"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ollama&repo=ollama&theme=tokyonight&hide_border=true" alt="ollama" /></a>
-<a href="https://github.com/n8n-io/n8n"><img src="https://github-readme-stats.vercel.app/api/pin/?username=n8n-io&repo=n8n&theme=tokyonight&hide_border=true" alt="n8n" /></a>
-<a href="https://github.com/langchain-ai/langchain"><img src="https://github-readme-stats.vercel.app/api/pin/?username=langchain-ai&repo=langchain&theme=tokyonight&hide_border=true" alt="langchain" /></a>
-<a href="https://github.com/anthropics/claude-code"><img src="https://github-readme-stats.vercel.app/api/pin/?username=anthropics&repo=claude-code&theme=tokyonight&hide_border=true" alt="claude-code" /></a>
+<a href="https://github.com/kunchenguid/firstmate"><img src="https://opengraph.githubassets.com/1/kunchenguid/firstmate" width="380" alt="firstmate" /></a>
+<a href="https://github.com/herdrdev/herdr"><img src="https://opengraph.githubassets.com/1/herdrdev/herdr" width="380" alt="herdr" /></a>
+<a href="https://github.com/Rede-Especialistas/rustyfiles"><img src="https://opengraph.githubassets.com/1/Rede-Especialistas/rustyfiles" width="380" alt="rustyfiles" /></a>
+<a href="https://github.com/Rede-Especialistas/rustyfiles-inalterm"><img src="https://opengraph.githubassets.com/1/Rede-Especialistas/rustyfiles-inalterm" width="380" alt="rustyfiles-inalterm" /></a>
+<a href="https://github.com/Rede-Especialistas/rustyfiles-hyperdownload"><img src="https://opengraph.githubassets.com/1/Rede-Especialistas/rustyfiles-hyperdownload" width="380" alt="rustyfiles-hyperdownload" /></a>
+<a href="https://github.com/ollama/ollama"><img src="https://opengraph.githubassets.com/1/ollama/ollama" width="380" alt="ollama" /></a>
+<a href="https://github.com/n8n-io/n8n"><img src="https://opengraph.githubassets.com/1/n8n-io/n8n" width="380" alt="n8n" /></a>
+<a href="https://github.com/langchain-ai/langchain"><img src="https://opengraph.githubassets.com/1/langchain-ai/langchain" width="380" alt="langchain" /></a>
+<a href="https://github.com/anthropics/claude-code"><img src="https://opengraph.githubassets.com/1/anthropics/claude-code" width="380" alt="claude-code" /></a>
 
 <sub>Os três rustyfiles são projetos que eu apoio e estou contribuindo.</sub>
 
@@ -126,7 +126,7 @@ Faço parte, como **Builder**, da comunidade **GoiAs**.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=GustavoRSNery&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="Troféus do GitHub" />
+<img src="assets/conquistas.svg" width="720" alt="Conquistas" />
 
 </div>
 
@@ -137,8 +137,9 @@ Faço parte, como **Builder**, da comunidade **GoiAs**.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=GustavoRSNery&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" height="150" alt="Estatísticas do GitHub" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoRSNery&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Linguagens mais usadas" />
+<img src="https://streak-stats.demolab.com/?user=GustavoRSNery&theme=tokyonight&hide_border=true" height="150" alt="Sequência de contribuições" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GustavoRSNery&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="100%" alt="Atividade" />
 
 </div>
 

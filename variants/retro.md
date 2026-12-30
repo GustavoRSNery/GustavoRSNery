@@ -9,7 +9,7 @@
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/gustavorsnery/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/go.ias/"><img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram da GoiAs" /></a>
+<a href="https://www.instagram.com/sant_neri/"><img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram" /></a>
 <a href="https://www.google.com/maps/place/Goi%C3%A2nia,+GO"><img src="assets/localizacao.svg" height="40" alt="Goiânia, GO · Brasil" /></a>
 
 <br/><br/>
@@ -99,7 +99,7 @@ Builder na **GoiAs** · [LinkedIn](https://www.linkedin.com/company/go.ias/posts
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=GustavoRSNery&theme=darkhub&no-frame=true&column=7&margin-w=10&margin-h=10" alt="Troféus do GitHub" />
+<img src="assets/conquistas.svg" width="720" alt="Conquistas" />
 
 <br/><br/>
 
