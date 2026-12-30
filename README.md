@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<img src="assets/ciclo-dev.svg" width="860" alt="Como um dev full cycle trabalha: escutar, desenhar, codar, testar, colocar no ar e melhorar" />
+<img src="assets/ciclo-dev.svg" width="860" alt="Full Cycle: requisitos, planejamento, desenho da solução, desenvolvimento, testes, DevSecOps, deploy e observabilidade" />
 
 </div>
 
