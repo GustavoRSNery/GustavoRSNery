@@ -66,11 +66,13 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 
 <div align="center">
 
-<a href="https://www.linkedin.com/company/go.ias/posts/"><img src="assets/proj-goias-evolution.svg" width="380" alt="GoiAs Evolution" /></a>
-<a href="https://github.com/GustavoRSNery/Vault"><img src="assets/proj-vault.svg" width="380" alt="Vault" /></a>
-<a href="https://github.com/GustavoRSNery/lib_monday_api"><img src="assets/proj-lib-monday-api.svg" width="380" alt="lib_monday_api" /></a>
-<a href="https://github.com/GustavoRSNery/MigaBot"><img src="assets/proj-migabot.svg" width="380" alt="MigaBot" /></a>
-<a href="https://github.com/GustavoRSNery/edge_driver_selenium"><img src="assets/proj-edge-driver-selenium.svg" width="380" alt="edge_driver_selenium" /></a>
+<table>
+<tr><td><a href="https://www.linkedin.com/company/go.ias/posts/"><img src="assets/card-goias-evolution.png" width="420" alt="GoiAs Evolution" /></a></td><td align="left"><b>GoiAs Evolution</b><br/>Site da comunidade<br/><sub>Criado em 08/05/2026</sub></td></tr>
+<tr><td><a href="https://github.com/GustavoRSNery/Vault"><img src="assets/card-vault.png" width="420" alt="Vault" /></a></td><td align="left"><b>Vault</b><br/>Cofre de senhas<br/><sub>Criado em 26/10/2026</sub></td></tr>
+<tr><td><a href="https://github.com/GustavoRSNery/lib_monday_api"><img src="assets/card-lib-monday-api.png" width="420" alt="lib_monday_api" /></a></td><td align="left"><b>lib_monday_api</b><br/>API Monday simplificada<br/><sub>Criado em 01/09/2025</sub></td></tr>
+<tr><td><a href="https://github.com/GustavoRSNery/MigaBot"><img src="assets/card-migabot.png" width="420" alt="MigaBot" /></a></td><td align="left"><b>MigaBot</b><br/>Assistente IA Telegram<br/><sub>Criado em 21/06/2025</sub></td></tr>
+<tr><td><a href="https://github.com/GustavoRSNery/edge_driver_selenium"><img src="assets/card-edge-driver-selenium.png" width="420" alt="edge_driver_selenium" /></a></td><td align="left"><b>edge_driver_selenium</b><br/>Selenium no Edge<br/><sub>Criado em 22/02/2025</sub></td></tr>
+</table>
 
 </div>
 
