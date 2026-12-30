@@ -151,8 +151,6 @@ Faço parte, como **Builder**, da comunidade **GoiAs**.
 
 <img src="https://streak-stats.demolab.com/?user=GustavoRSNery&theme=tokyonight&hide_border=true" height="150" alt="Sequência de contribuições" />
 
-<img src="assets/atividade.svg" width="860" alt="Atividade por semana nos últimos 12 meses" />
-
 </div>
 
 </details>
