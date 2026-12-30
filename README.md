@@ -14,6 +14,14 @@
 
 <br/>
 
+<div align="center">
+
+<img src="assets/ciclo-dev.svg" width="860" alt="Como um dev full cycle trabalha: escutar, desenhar, codar, testar, colocar no ar e melhorar" />
+
+</div>
+
+<br/>
+
 <details open>
   <summary><h2>👨‍💻 Sobre</h2></summary>
 
