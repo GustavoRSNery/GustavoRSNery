@@ -81,9 +81,12 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 
 <div align="center">
 
-<a href="https://github.com/kunchenguid/firstmate"><img src="https://opengraph.githubassets.com/1/kunchenguid/firstmate" width="380" alt="firstmate" /></a>
-<a href="https://github.com/herdrdev/herdr"><img src="https://opengraph.githubassets.com/1/herdrdev/herdr" width="380" alt="herdr" /></a>
-<a href="https://github.com/Renan-Nunes/SemDireitoAutoral"><img src="https://opengraph.githubassets.com/1/Renan-Nunes/SemDireitoAutoral" width="380" alt="SemDireitoAutoral" /></a>
+<a href="https://github.com/kunchenguid/firstmate"><img src="assets/gosto-firstmate.svg" width="380" alt="firstmate" /></a>
+<a href="https://github.com/herdrdev/herdr"><img src="assets/gosto-herdr.svg" width="380" alt="herdr" /></a>
+<a href="https://github.com/gelenmedya/rustyfiles"><img src="assets/gosto-rustyfiles.svg" width="380" alt="rustyfiles" /></a>
+<a href="https://github.com/gelenmedya/inalterm"><img src="assets/gosto-inalterm.svg" width="380" alt="inalterm" /></a>
+<a href="https://github.com/gelenmedya/hyperdownload"><img src="assets/gosto-hyperdownload.svg" width="380" alt="hyperdownload" /></a>
+<a href="https://github.com/Renan-Nunes/SemDireitoAutoral"><img src="assets/gosto-sda.svg" width="380" alt="SemDireitoAutoral" /></a>
 
 </div>
 
