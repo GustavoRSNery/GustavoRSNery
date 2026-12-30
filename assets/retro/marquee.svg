@@ -3,7 +3,7 @@
   <rect x="2" y="2" width="796" height="40" fill="none" stroke="#00ff00" stroke-width="2"/>
   <clipPath id="c"><rect x="6" y="4" width="788" height="36"/></clipPath>
   <g clip-path="url(#c)"><text y="29" font-family="Courier New, monospace" font-size="20" font-weight="bold" fill="#00ff00">
-    ★ OBRIGADO POR VISITAR ★ PYTHON · JAVA · C# ★ AWS · AZURE · GCP ★ GOIAS BUILDER ★ OBRIGADO POR VISITAR ★
-    <animate attributeName="x" from="800" to="-1100" dur="14s" repeatCount="indefinite"/>
+    ★ SEJA BEM-VINDO(A) ★ FUNCIONA NA MINHA MÁQUINA ★ PYTHON · JAVA · C# ★ AWS · AZURE · GCP ★ ROBÔ TRABALHA, EU TOMO O CAFÉ ★ GOIAS BUILDER ★ OBRIGADO POR VISITAR ★
+    <animate attributeName="x" from="800" to="-1700" dur="22s" repeatCount="indefinite"/>
   </text></g>
 </svg>
