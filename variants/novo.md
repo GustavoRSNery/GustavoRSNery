@@ -104,6 +104,8 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 
 Faço parte, como **Builder**, da comunidade **GoiAs**.
 
+<a href="https://www.linkedin.com/company/go.ias/posts/"><img src="assets/logo-goias.png" height="90" alt="GoiAs" /></a>
+
 <a href="https://www.linkedin.com/company/go.ias/posts/"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="GoiAs no LinkedIn" /></a>&nbsp;&nbsp;
 <a href="https://www.instagram.com/go.ias/"><img src="https://skillicons.dev/icons?i=instagram" height="44" alt="GoiAs no Instagram" /></a>
 
