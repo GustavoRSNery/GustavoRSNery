@@ -18,6 +18,10 @@
 
 <img src="assets/ciclo-dev.svg" width="860" alt="Full Cycle: requisitos, planejamento, desenho da solução, desenvolvimento, testes, DevSecOps, deploy e observabilidade" />
 
+<br/>
+
+<img src="assets/ciclo-fases.svg" width="860" alt="Cada fase por dentro: requisitos, planejamento, desenho, desenvolvimento, testes, DevSecOps, deploy e observabilidade" />
+
 </div>
 
 <br/>
