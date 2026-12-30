@@ -47,9 +47,6 @@ Engenheiro de software sênior. Automação, IA, RPA e SaaS em Python, Java e C#
 <a href="https://www.linkedin.com/company/10975376/"><img src="assets/logo-sicoob.png" height="70" alt="Sicoob" /></a>
 <a href="https://www.linkedin.com/company/zamp/"><img src="assets/logo-zamp.png" height="70" alt="ZAMP" /></a>
 <a href="https://www.linkedin.com/company/gruposagaoficial/"><img src="assets/logo-saga.png" height="70" alt="Saga" /></a>
-
-Como freelancer:
-
 <a href="https://www.linkedin.com/company/aivxtech/posts/"><img src="assets/logo-aivx.svg" height="70" alt="AIVX" /></a>
 <a href="https://www.elevxtech.com/"><img src="assets/logo-elevx.svg" height="70" alt="ELEVX" /></a>
 
