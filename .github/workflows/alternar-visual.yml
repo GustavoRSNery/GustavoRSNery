@@ -34,6 +34,16 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/oldschool.py
 
+      - name: Cobrinha original do GitHub (Platane/snk)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: GustavoRSNery
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark
+
+      - name: Copiar a cobrinha
+        run: cp dist/snake-dark.svg assets/oldschool/snake.svg
+
       - name: Escolher o visual
         env:
           ESCOLHA: ${{ inputs.visual || 'auto' }}
