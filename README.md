@@ -25,13 +25,13 @@
 <details open>
   <summary><h2>👨‍💻 Sobre</h2></summary>
 
-Engenheiro de software sênior, apaixonado por **ciclo completo de produto**: entender o processo, desenhar a
-arquitetura, automatizar e colocar no ar. Trabalho com **IA, RPA e SaaS**, principalmente em Python, Java e C#.
+Engenheiro de software sênior. Transformo processo manual em sistema que roda sozinho:
+levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em **IA, RPA e SaaS**, em Python, Java e C#.
 
-- 🤖 Robôs e automações de ponta a ponta, de UiPath a Python/Selenium
-- 🧠 IA aplicada: OCR de alta performance, visão computacional (YOLO, SAM 2), LLMs e multiagentes locais
-- 🏗️ Código limpo: S.O.L.I.D., padrões de projeto e camadas bem separadas
-- ☁️ Nuvem em produção, com **AWS, Microsoft Azure (e Fabric) e Google Cloud**
+- Automação de ponta a ponta, de UiPath a Python/Selenium
+- IA aplicada: OCR, visão computacional (YOLO, SAM 2), LLMs e multiagentes locais
+- S.O.L.I.D., padrões de projeto e camadas separadas
+- AWS, Azure (com Fabric) e Google Cloud em produção
 
 </details>
 
@@ -40,7 +40,7 @@ arquitetura, automatizar e colocar no ar. Trabalho com **IA, RPA e SaaS**, princ
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp&perline=3" height="64" alt="AWS, Microsoft Azure e Google Cloud" />
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp&perline=3" height="90" alt="AWS, Microsoft Azure e Google Cloud" />
 
 </div>
 

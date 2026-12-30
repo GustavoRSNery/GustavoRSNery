@@ -26,14 +26,14 @@
 
 **Sobre mim**
 
-Engenheiro de software sênior. Ciclo completo de produto, com **IA, RPA e SaaS** em Python, Java e C#.
+Engenheiro de software sênior. Automação, IA, RPA e SaaS em Python, Java e C#. Do problema à produção.
 
 </td>
 <td align="center" width="50%">
 
 **Nuvem**
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp&perline=3" alt="AWS, Azure e Google Cloud" />
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp&perline=3" height="70" alt="AWS, Azure e Google Cloud" />
 
 </td>
 </tr>
