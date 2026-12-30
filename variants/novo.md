@@ -81,12 +81,11 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 
 <div align="center">
 
-<a href="https://github.com/kunchenguid/firstmate"><img src="assets/gosto-firstmate.svg" width="380" alt="firstmate" /></a>
-<a href="https://github.com/herdrdev/herdr"><img src="assets/gosto-herdr.svg" width="380" alt="herdr" /></a>
-<a href="https://github.com/gelenmedya/rustyfiles"><img src="assets/gosto-rustyfiles.svg" width="380" alt="rustyfiles" /></a>
-<a href="https://github.com/gelenmedya/inalterm"><img src="assets/gosto-inalterm.svg" width="380" alt="inalterm" /></a>
-<a href="https://github.com/gelenmedya/hyperdownload"><img src="assets/gosto-hyperdownload.svg" width="380" alt="hyperdownload" /></a>
-<a href="https://github.com/Renan-Nunes/SemDireitoAutoral"><img src="assets/gosto-sda.svg" width="380" alt="SemDireitoAutoral" /></a>
+<a href="https://github.com/kunchenguid/firstmate"><img src="assets/gosto-firstmate.png" width="410" alt="firstmate: Agente com tripulação, criado em 12/06/2026" /></a> <a href="https://github.com/herdrdev/herdr"><img src="assets/gosto-herdr.png" width="410" alt="herdr: Runtime de agentes, criado em 27/03/2026" /></a>
+<br/>
+<a href="https://github.com/gelenmedya/rustyfiles"><img src="assets/gosto-rustyfiles.png" width="410" alt="rustyfiles: Gerenciador de arquivos, criado em 07/11/2026" /></a> <a href="https://github.com/gelenmedya/inalterm"><img src="assets/gosto-inalterm.png" width="410" alt="inalterm: Terminal para agentes, criado em 13/12/2026" /></a>
+<br/>
+<a href="https://github.com/gelenmedya/hyperdownload"><img src="assets/gosto-hyperdownload.png" width="410" alt="hyperdownload: Gerenciador de downloads, criado em 20/11/2026" /></a> <a href="https://github.com/Renan-Nunes/SemDireitoAutoral"><img src="assets/gosto-sda.png" width="410" alt="SemDireitoAutoral: Estante 3D, criado em 28/12/2026" /></a>
 
 </div>
 
