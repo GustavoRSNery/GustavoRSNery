@@ -33,7 +33,7 @@ Engenheiro de software sênior. Automação, IA, RPA e SaaS em Python, Java e C#
 
 **Nuvem**
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp&perline=3" height="70" alt="AWS, Azure e Google Cloud" />
+<img src="assets/nuvem-aws.svg" height="70" alt="AWS" /> <img src="assets/nuvem-azure.svg" height="70" alt="Microsoft Azure" /> <img src="assets/nuvem-gcp.svg" height="70" alt="Google Cloud" />
 
 </td>
 </tr>

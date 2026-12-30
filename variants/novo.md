@@ -40,7 +40,7 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp&perline=3" height="90" alt="AWS, Microsoft Azure e Google Cloud" />
+<img src="assets/nuvem-aws.svg" height="90" alt="AWS" /> <img src="assets/nuvem-azure.svg" height="90" alt="Microsoft Azure" /> <img src="assets/nuvem-gcp.svg" height="90" alt="Google Cloud" />
 
 </div>
 
