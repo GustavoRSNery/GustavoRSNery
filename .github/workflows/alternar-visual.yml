@@ -8,6 +8,7 @@ on:
   schedule:
     - cron: "5 10 * * *"
     - cron: "5 21 * * *"
+    - cron: "15 */6 * * *"
   workflow_dispatch:
     inputs:
       visual:
@@ -28,6 +29,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Atualizar cobrinha e ficha do jogador (OldSchool)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/oldschool.py
+
       - name: Escolher o visual
         env:
           ESCOLHA: ${{ inputs.visual || 'auto' }}
@@ -44,5 +50,5 @@ jobs:
         run: |
           git config user.name "GustavoRSNery"
           git config user.email "gustavorsnery@gmail.com"
-          git add README.md
+          git add README.md assets/oldschool
           git diff --cached --quiet || (git commit -m "Alterna o visual do perfil" && git pull --rebase origin main && git push)
