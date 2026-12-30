@@ -73,7 +73,7 @@ Engenheiro de software sênior. Automação, IA, RPA e SaaS em Python, Java e C#
 
 **Projetos que eu gosto**
 
-[firstmate](https://github.com/kunchenguid/firstmate) · [herdr](https://github.com/herdrdev/herdr) · [ollama](https://github.com/ollama/ollama) · [n8n](https://github.com/n8n-io/n8n) · [langchain](https://github.com/langchain-ai/langchain) · [SemDireitoAutoral](https://github.com/Renan-Nunes/SemDireitoAutoral)
+[firstmate](https://github.com/kunchenguid/firstmate) · [herdr](https://github.com/herdrdev/herdr) · [SemDireitoAutoral](https://github.com/Renan-Nunes/SemDireitoAutoral)
 
 </td>
 <td align="center">

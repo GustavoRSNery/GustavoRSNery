@@ -82,16 +82,7 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 
 <a href="https://github.com/kunchenguid/firstmate"><img src="https://opengraph.githubassets.com/1/kunchenguid/firstmate" width="380" alt="firstmate" /></a>
 <a href="https://github.com/herdrdev/herdr"><img src="https://opengraph.githubassets.com/1/herdrdev/herdr" width="380" alt="herdr" /></a>
-<a href="https://github.com/Rede-Especialistas/rustyfiles"><img src="https://opengraph.githubassets.com/1/Rede-Especialistas/rustyfiles" width="380" alt="rustyfiles" /></a>
-<a href="https://github.com/Rede-Especialistas/rustyfiles-inalterm"><img src="https://opengraph.githubassets.com/1/Rede-Especialistas/rustyfiles-inalterm" width="380" alt="rustyfiles-inalterm" /></a>
-<a href="https://github.com/Rede-Especialistas/rustyfiles-hyperdownload"><img src="https://opengraph.githubassets.com/1/Rede-Especialistas/rustyfiles-hyperdownload" width="380" alt="rustyfiles-hyperdownload" /></a>
-<a href="https://github.com/ollama/ollama"><img src="https://opengraph.githubassets.com/1/ollama/ollama" width="380" alt="ollama" /></a>
-<a href="https://github.com/n8n-io/n8n"><img src="https://opengraph.githubassets.com/1/n8n-io/n8n" width="380" alt="n8n" /></a>
-<a href="https://github.com/langchain-ai/langchain"><img src="https://opengraph.githubassets.com/1/langchain-ai/langchain" width="380" alt="langchain" /></a>
-<a href="https://github.com/anthropics/claude-code"><img src="https://opengraph.githubassets.com/1/anthropics/claude-code" width="380" alt="claude-code" /></a>
 <a href="https://github.com/Renan-Nunes/SemDireitoAutoral"><img src="https://opengraph.githubassets.com/1/Renan-Nunes/SemDireitoAutoral" width="380" alt="SemDireitoAutoral" /></a>
-
-<sub>Os três rustyfiles são projetos que eu apoio e estou contribuindo.</sub>
 
 </div>
 
