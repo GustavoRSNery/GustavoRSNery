@@ -72,7 +72,7 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 <br/>
 <a href="https://github.com/GustavoRSNery/lib_monday_api"><img src="assets/item-lib-monday-api.png" width="410" alt="lib_monday_api: API Monday simplificada, criado em 01/09/2025" /></a> <a href="https://github.com/GustavoRSNery/MigaBot"><img src="assets/item-migabot.png" width="410" alt="MigaBot: Assistente IA Telegram, criado em 21/06/2025" /></a>
 <br/>
-<a href="https://github.com/GustavoRSNery/edge_driver_selenium"><img src="assets/item-edge-driver-selenium.png" width="410" alt="edge_driver_selenium: Selenium no Edge, criado em 22/02/2025" /></a>
+<a href="https://github.com/GustavoRSNery/edge_driver_selenium"><img src="assets/item-edge-driver-selenium.png" width="410" alt="edge_driver_selenium: Selenium no Edge, criado em 22/02/2025" /></a> <a href="https://github.com/GustavoRSNery/my-wallet"><img src="assets/item-my-wallet.png" width="410" alt="my-wallet: Finanças local-first, criado em 28/12/2026" /></a>
 
 </div>
 
