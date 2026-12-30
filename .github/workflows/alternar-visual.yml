@@ -1,9 +1,23 @@
 name: Alternar visual do perfil
 
+# Profissional (novo): das 18h as 7h, horario de Brasilia.
+# Zueira (retro): das 7h as 18h, horario de Brasilia.
+# Brasilia = UTC-3 (sem horario de verao): 07h = 10h UTC e 18h = 21h UTC.
+
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "5 10 * * *"
+    - cron: "5 21 * * *"
   workflow_dispatch:
+    inputs:
+      visual:
+        description: "auto (pelo horario), novo ou retro"
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - novo
+          - retro
 
 permissions:
   contents: write
@@ -14,17 +28,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Sortear o visual (50% novo, 50% retro)
+      - name: Escolher o visual
+        env:
+          ESCOLHA: ${{ inputs.visual || 'auto' }}
         run: |
-          if [ $((RANDOM % 2)) -eq 0 ]; then
-            cp variants/novo.md README.md
-          else
-            cp variants/retro.md README.md
+          if [ "$ESCOLHA" = "auto" ]; then
+            hora=$(TZ=America/Sao_Paulo date +%H)
+            hora=$((10#$hora))
+            if [ "$hora" -ge 7 ] && [ "$hora" -lt 18 ]; then ESCOLHA=retro; else ESCOLHA=novo; fi
           fi
+          echo "Visual escolhido: $ESCOLHA"
+          cp "variants/$ESCOLHA.md" README.md
 
       - name: Publicar se mudou
         run: |
           git config user.name "GustavoRSNery"
           git config user.email "gustavorsnery@gmail.com"
           git add README.md
-          git diff --cached --quiet || (git commit -m "Alterna o visual do perfil" && git push)
+          git diff --cached --quiet || (git commit -m "Alterna o visual do perfil" && git pull --rebase origin main && git push)
