@@ -55,7 +55,7 @@ Engenheiro de software sênior. Automação, IA, RPA e SaaS em Python, Java e C#
 
 **Meus projetos**
 
-[financas-pessoais](https://github.com/GustavoRSNery/financas-pessoais) · [evolution](https://github.com/GustavoRSNery/evolution) · [GoiAs Evolution](https://www.linkedin.com/company/go.ias/posts/) · [lib_monday_api](https://github.com/GustavoRSNery/lib_monday_api)
+[GoiAs Evolution](https://www.linkedin.com/company/go.ias/posts/) (08/05/2026) · [Vault](https://github.com/GustavoRSNery/Vault) (26/10/2026) · [lib_monday_api](https://github.com/GustavoRSNery/lib_monday_api) (01/09/2025) · [MigaBot](https://github.com/GustavoRSNery/MigaBot) (21/06/2025) · [edge_driver_selenium](https://github.com/GustavoRSNery/edge_driver_selenium) (22/02/2025)
 
 </td>
 </tr>

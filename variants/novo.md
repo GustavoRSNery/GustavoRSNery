@@ -66,10 +66,11 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 
 <div align="center">
 
-<a href="https://github.com/GustavoRSNery/financas-pessoais"><img src="https://opengraph.githubassets.com/1/GustavoRSNery/financas-pessoais" width="380" alt="financas-pessoais" /></a>
-<a href="https://github.com/GustavoRSNery/evolution"><img src="https://opengraph.githubassets.com/1/GustavoRSNery/evolution" width="380" alt="evolution" /></a>
-<a href="https://www.linkedin.com/company/go.ias/posts/"><img src="assets/card-goias-evolution.svg" alt="GoiAs Evolution" /></a>
-<a href="https://github.com/GustavoRSNery/lib_monday_api"><img src="https://opengraph.githubassets.com/1/GustavoRSNery/lib_monday_api" width="380" alt="lib_monday_api" /></a>
+<a href="https://www.linkedin.com/company/go.ias/posts/"><img src="assets/proj-goias-evolution.svg" width="380" alt="GoiAs Evolution" /></a>
+<a href="https://github.com/GustavoRSNery/Vault"><img src="assets/proj-vault.svg" width="380" alt="Vault" /></a>
+<a href="https://github.com/GustavoRSNery/lib_monday_api"><img src="assets/proj-lib-monday-api.svg" width="380" alt="lib_monday_api" /></a>
+<a href="https://github.com/GustavoRSNery/MigaBot"><img src="assets/proj-migabot.svg" width="380" alt="MigaBot" /></a>
+<a href="https://github.com/GustavoRSNery/edge_driver_selenium"><img src="assets/proj-edge-driver-selenium.svg" width="380" alt="edge_driver_selenium" /></a>
 
 </div>
 
