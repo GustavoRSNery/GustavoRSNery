@@ -99,7 +99,7 @@ Builder na **GoiAs** · [LinkedIn](https://www.linkedin.com/company/go.ias/posts
 
 <br/>
 
-<img src="assets/conquistas.svg" width="720" alt="Conquistas" />
+<a href="https://github.com/GustavoRSNery?tab=achievements"><img src="assets/conquistas.png" width="600" alt="Conquistas do GitHub" /></a>
 
 <br/><br/>
 

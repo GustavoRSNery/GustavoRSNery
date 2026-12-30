@@ -133,7 +133,7 @@ Faço parte, como **Builder**, da comunidade **GoiAs**.
 
 <div align="center">
 
-<img src="assets/conquistas.svg" width="720" alt="Conquistas" />
+<a href="https://github.com/GustavoRSNery?tab=achievements"><img src="assets/conquistas.png" width="600" alt="Conquistas do GitHub: Pull Shark e Quickdraw. Próximas: YOLO, Pair Extraordinaire, Starstruck e Galaxy Brain" /></a>
 
 </div>
 
