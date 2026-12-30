@@ -89,6 +89,7 @@ arquitetura, automatizar e colocar no ar. Trabalho com **IA, RPA e SaaS**, princ
 <a href="https://github.com/n8n-io/n8n"><img src="https://opengraph.githubassets.com/1/n8n-io/n8n" width="380" alt="n8n" /></a>
 <a href="https://github.com/langchain-ai/langchain"><img src="https://opengraph.githubassets.com/1/langchain-ai/langchain" width="380" alt="langchain" /></a>
 <a href="https://github.com/anthropics/claude-code"><img src="https://opengraph.githubassets.com/1/anthropics/claude-code" width="380" alt="claude-code" /></a>
+<a href="https://github.com/Renan-Nunes/SemDireitoAutoral"><img src="https://opengraph.githubassets.com/1/Renan-Nunes/SemDireitoAutoral" width="380" alt="SemDireitoAutoral" /></a>
 
 <sub>Os três rustyfiles são projetos que eu apoio e estou contribuindo.</sub>
 
