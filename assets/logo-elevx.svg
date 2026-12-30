@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190"><rect x="1" y="1" width="418" height="188" rx="28" fill="#fff" stroke="#d0d7de" stroke-width="2"/><svg x="52" y="40" width="130" height="130" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="evg" gradientUnits="userSpaceOnUse" x1="36" y1="256" x2="476" y2="256">
+      <stop offset="0%" stop-color="#00384e" />
+      <stop offset="48%" stop-color="#3c017e" />
+      <stop offset="100%" stop-color="#f48120" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="#ffffff" />
+  <g transform="translate(51.2, 51.2) scale(0.8)">
+    <path
+      d="M 44 468 V 188 Q 44 170 54 160 L 69.5 144.5 M 98.5 115.5 L 126 88 Q 138 76 154 76 H 231.5 M 280.5 76 H 358 Q 374 76 386 88 L 413.5 115.5 M 442.5 144.5 L 458 160 Q 468 170 468 188 V 468"
+      stroke="url(#evg)"
+      stroke-width="18"
+      stroke-linecap="butt"
+      stroke-linejoin="round"
+    />
+    <circle cx="84" cy="130" r="20.5" stroke="url(#evg)" stroke-width="10" />
+    <circle cx="84" cy="130" r="9.5" fill="url(#evg)" />
+    <circle cx="256" cy="76" r="24.5" stroke="url(#evg)" stroke-width="11" />
+    <circle cx="256" cy="76" r="11.5" fill="url(#evg)" />
+    <circle cx="428" cy="130" r="20.5" stroke="url(#evg)" stroke-width="10" />
+    <circle cx="428" cy="130" r="9.5" fill="url(#evg)" />
+    <path
+      d="M 120 190 V 336 M 120 368 V 432 M 154 114 V 168 M 154 200 V 410 M 188 114 V 296 M 188 328 V 396 M 222 114 V 380 M 256 126 V 222 M 256 254 V 364 M 290 114 V 380 M 324 114 V 296 M 324 328 V 396 M 358 114 V 168 M 358 200 V 410 M 392 190 V 336 M 392 368 V 432"
+      stroke="url(#evg)"
+      stroke-width="5"
+      stroke-linecap="round"
+    />
+    <circle cx="120" cy="352" r="9.5" fill="url(#evg)" />
+    <circle cx="154" cy="184" r="9.5" fill="url(#evg)" />
+    <circle cx="188" cy="312" r="9.5" fill="url(#evg)" />
+    <circle cx="256" cy="238" r="9.5" fill="url(#evg)" />
+    <circle cx="324" cy="312" r="9.5" fill="url(#evg)" />
+    <circle cx="358" cy="184" r="9.5" fill="url(#evg)" />
+    <circle cx="392" cy="352" r="9.5" fill="url(#evg)" />
+  </g>
+</svg><text x="196" y="116" font-family="Segoe UI,Arial,sans-serif" font-size="52" font-weight="800" letter-spacing="1" fill="#3c017e">ELEVX</text></svg>

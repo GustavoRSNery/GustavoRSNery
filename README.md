@@ -57,6 +57,11 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 <a href="https://www.linkedin.com/company/zamp/"><img src="assets/logo-zamp.png" height="90" alt="ZAMP" /></a>
 <a href="https://www.linkedin.com/company/gruposagaoficial/"><img src="assets/logo-saga.png" height="90" alt="Saga" /></a>
 
+<sub>Como freelancer</sub>
+
+<a href="https://www.linkedin.com/company/aivxtech/posts/"><img src="assets/logo-aivx.svg" height="90" alt="AIVX" /></a>
+<a href="https://www.elevxtech.com/"><img src="assets/logo-elevx.svg" height="90" alt="ELEVX" /></a>
+
 </div>
 
 </details>
