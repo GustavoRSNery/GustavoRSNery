@@ -38,9 +38,9 @@
 
 <hr/>
 
-<h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/thinking-smile.gif" width="38" alt="" /> ▒▒ FICHA DO JOGADOR ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/lightning.gif" width="38" alt="" /></h2>
+<h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/thinking-smile.gif" width="38" alt="" /> ▒▒ FICHA DE PERSONAGEM ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/lightning.gif" width="38" alt="" /></h2>
 
-<img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/oldschool/ficha.svg" width="820" alt="Ficha do jogador: repositórios, seguidores, estrelas, PRs, commits e linguagens" />
+<img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/oldschool/ficha.svg" width="820" alt="Ficha de personagem estilo D&amp;D no prompt de comando" />
 
 <hr/>
 
