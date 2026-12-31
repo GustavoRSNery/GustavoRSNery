@@ -82,6 +82,8 @@ levantar o problema, desenhar a arquitetura, automatizar e manter no ar. Foco em
 <a href="https://github.com/GustavoRSNery/lib_monday_api"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/item-lib-monday-api.png" width="410" alt="lib_monday_api: API Monday simplificada, criado em 01/09/2025" /></a> <a href="https://github.com/GustavoRSNery/MigaBot"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/item-migabot.png" width="410" alt="MigaBot: Assistente IA Telegram, criado em 21/06/2025" /></a>
 <br/>
 <a href="https://github.com/GustavoRSNery/edge_driver_selenium"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/item-edge-driver-selenium.png" width="410" alt="edge_driver_selenium: Selenium no Edge, criado em 22/02/2025" /></a> <a href="https://github.com/GustavoRSNery/my-wallet"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/item-my-wallet.png" width="410" alt="my-wallet: Finanças local-first, criado em 28/12/2026" /></a>
+<br/>
+<a href="https://github.com/GustavoRSNery/conversa-claude"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/item-conversa-claude.png" width="410" alt="conversa-claude: Claude por voz, criado em 31/12/2026" /></a>
 
 </div>
 

@@ -58,6 +58,12 @@
 
 <hr/>
 
+<h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/hot-smile.png" width="38" alt="" /> ▒▒ MEUS PROJETOS ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/star.png" width="38" alt="" /></h2>
+
+<a href="https://github.com/GustavoRSNery/conversa-claude"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/item-conversa-claude.png" width="410" alt="conversa-claude: Claude por voz, criado em 31/12/2026" /></a>
+
+<hr/>
+
 <h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/birthday-cake.gif" width="38" alt="" /> ▒▒ SALA DE TROFÉUS ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/star.png" width="38" alt="" /></h2>
 
 <a href="https://github.com/GustavoRSNery?tab=achievements"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/conquistas.png" width="600" alt="Conquistas do GitHub" /></a>
