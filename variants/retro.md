@@ -28,7 +28,7 @@
 
 <p><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/winking-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/party-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/sleepy-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/i-dont-know-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/crying-face.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/thinking-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/eye-rolling-smile.gif" width="32" alt="" /></p>
 
-<h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/winking-smile.gif" width="38" alt="" /> ▒▒ MSN MESSENGER ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/party-smile.gif" width="38" alt="" /></h2>
+<h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/winking-smile.gif" width="38" alt="" /> ▒▒ OLHA A MENSAGEM!! ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/party-smile.gif" width="38" alt="" /></h2>
 
 <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/oldschool/msn.svg" width="720" alt="Janela de MSN: Gustavo Nery está online" />
 
