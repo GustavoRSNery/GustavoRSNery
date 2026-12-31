@@ -26,7 +26,9 @@
 
 <br/><br/>
 
-<h2>▒▒ MSN MESSENGER ▒▒</h2>
+<p><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/winking-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/party-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/sleepy-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/i-dont-know-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/crying-face.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/thinking-smile.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/eye-rolling-smile.gif" width="32" alt="" /></p>
+
+<h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/winking-smile.gif" width="38" alt="" /> ▒▒ MSN MESSENGER ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/party-smile.gif" width="38" alt="" /></h2>
 
 <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/oldschool/msn.svg" width="720" alt="Janela de MSN: Gustavo Nery está online" />
 
@@ -36,13 +38,13 @@
 
 <hr/>
 
-<h2>▒▒ FICHA DO JOGADOR ▒▒</h2>
+<h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/thinking-smile.gif" width="38" alt="" /> ▒▒ FICHA DO JOGADOR ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/lightning.gif" width="38" alt="" /></h2>
 
 <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/oldschool/ficha.svg" width="820" alt="Ficha do jogador: repositórios, seguidores, estrelas, PRs, commits e linguagens" />
 
 <hr/>
 
-<h2>▒▒ SNAKE.EXE ▒▒</h2>
+<h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/vampire-bat.gif" width="38" alt="" /> ▒▒ SNAKE.EXE ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/eye-rolling-smile.gif" width="38" alt="" /></h2>
 
 <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/oldschool/snake.svg" width="835" alt="Cobrinha comendo as contribuições do último ano" />
 
@@ -52,13 +54,13 @@
 
 <hr/>
 
-<h2>▒▒ SALA DE TROFÉUS ▒▒</h2>
+<h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/birthday-cake.gif" width="38" alt="" /> ▒▒ SALA DE TROFÉUS ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/star.png" width="38" alt="" /></h2>
 
 <a href="https://github.com/GustavoRSNery?tab=achievements"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/conquistas.png" width="600" alt="Conquistas do GitHub" /></a>
 
 <hr/>
 
-<p>:-) &nbsp; ;-) &nbsp; :-D &nbsp; 8-) &nbsp; :-P &nbsp; (y) &nbsp; <b>★ OBRIGADO POR VISITAR ★</b> &nbsp; (L) &nbsp; :-O &nbsp; :'( &nbsp; (6) &nbsp; (@)</p>
+<p><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/hot-smile.png" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/red-heart.png" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/devil.png" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/angel.png" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/cat-face.png" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/beer-mug.png" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/star.png" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/lightning.gif" width="32" alt="" /> <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/vampire-bat.gif" width="32" alt="" /><br/><b>★ OBRIGADO POR VISITAR ★</b></p>
 
 <p><sub>🚧 Site eternamente em construção 🚧 · Melhor visualizado em 800x600, com Internet Explorer 6</sub></p>
 
