@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SNAKE.EXE - Gustavo Nery</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#008080;font-family:"Courier New",monospace}
+.win{background:#c0c0c0;border:2px solid;border-color:#fff #404040 #404040 #fff;padding:4px;box-shadow:2px 2px 0 #000}
+.bar{background:#000080;color:#fff;font-weight:bold;padding:3px 6px;display:flex;justify-content:space-between}
+.bar a{background:#c0c0c0;color:#000;text-decoration:none;padding:0 6px;border:1px solid #000}
+.info{display:flex;justify-content:space-between;padding:6px 4px;font-weight:bold}
+canvas{display:block;background:#000;border:2px inset #808080;touch-action:none}
+.hint{padding:6px 4px;font-size:12px}
+</style></head><body>
+<div class="win"><div class="bar"><span>SNAKE.EXE</span><a href="https://github.com/GustavoRSNery">X</a></div>
+<div class="info"><span>PONTOS: <b id="s">0</b></span><span>RECORDE: <b id="b">0</b></span></div>
+<canvas id="c" width="400" height="400"></canvas>
+<div class="hint">Setas ou WASD para mover · Espaço reinicia · no celular, deslize o dedo</div></div>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),N=20,S=c.width/N;
+let snake,dir,next,food,score,best=+localStorage.getItem('snake-best')||0,timer,over,started;
+document.getElementById('b').textContent=best;
+function reset(){snake=[{x:10,y:10},{x:9,y:10},{x:8,y:10}];dir={x:1,y:0};next=dir;score=0;over=false;started=false;place();document.getElementById('s').textContent=0;draw();clearInterval(timer);timer=setInterval(tick,120);}
+function place(){do{food={x:Math.random()*N|0,y:Math.random()*N|0}}while(snake.some(p=>p.x===food.x&&p.y===food.y));}
+function tick(){
+ if(over||!started)return draw();
+ dir=next;const h={x:snake[0].x+dir.x,y:snake[0].y+dir.y};
+ if(h.x<0||h.y<0||h.x>=N||h.y>=N||snake.some(p=>p.x===h.x&&p.y===h.y)){over=true;if(score>best){best=score;localStorage.setItem('snake-best',best);document.getElementById('b').textContent=best}return draw();}
+ snake.unshift(h);
+ if(h.x===food.x&&h.y===food.y){score++;document.getElementById('s').textContent=score;place();clearInterval(timer);timer=setInterval(tick,Math.max(60,120-score*3));}else snake.pop();
+ draw();}
+function draw(){
+ x.fillStyle='#000';x.fillRect(0,0,c.width,c.height);
+ x.fillStyle='#ff4d4d';x.fillRect(food.x*S+2,food.y*S+2,S-4,S-4);
+ snake.forEach((p,i)=>{x.fillStyle=i?'#39d353':'#9bff9b';x.fillRect(p.x*S+1,p.y*S+1,S-2,S-2)});
+ x.fillStyle='#fff';x.font='bold 18px Courier New';x.textAlign='center';
+ if(!started&&!over)x.fillText('Aperte uma seta para começar',c.width/2,c.height/2);
+ if(over){x.fillText('GAME OVER - Espaço para reiniciar',c.width/2,c.height/2);}}
+function turn(d){if(over)return;if(d.x===-dir.x&&d.y===-dir.y)return;next=d;started=true;}
+const K={ArrowUp:{x:0,y:-1},w:{x:0,y:-1},ArrowDown:{x:0,y:1},s:{x:0,y:1},ArrowLeft:{x:-1,y:0},a:{x:-1,y:0},ArrowRight:{x:1,y:0},d:{x:1,y:0}};
+addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();return reset();}const d=K[e.key]||K[e.key.toLowerCase()];if(d){e.preventDefault();turn(d);}});
+let t0;c.addEventListener('touchstart',e=>{t0=e.touches[0];if(over)reset();},{passive:true});
+c.addEventListener('touchend',e=>{if(!t0)return;const t=e.changedTouches[0],dx=t.clientX-t0.clientX,dy=t.clientY-t0.clientY;
+ if(Math.abs(dx)>Math.abs(dy))turn({x:dx>0?1:-1,y:0});else turn({x:0,y:dy>0?1:-1});},{passive:true});
+reset();
+</script></body></html>

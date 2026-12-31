@@ -50,6 +50,10 @@
 
 <br/>
 
+<a href="https://gustavorsnery.github.io/GustavoRSNery/"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/btn-jogar-snake.svg" alt="Jogar Snake de verdade" /></a>
+
+<br/>
+
 <img src="https://streak-stats.demolab.com/?user=GustavoRSNery&theme=tokyonight&hide_border=true" height="150" alt="Sequência de contribuições" />
 
 <hr/>
