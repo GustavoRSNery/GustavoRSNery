@@ -50,7 +50,7 @@
 
 <br/>
 
-<a href="https://gustavorsnery.github.io/GustavoRSNery/"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/btn-jogar-snake.svg" alt="Jogar Snake de verdade" /></a>
+<a href="https://gustavorsnery.github.io/GustavoRSNery/"><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/btn-jogar-snake.svg?v=2" alt="Jogar Snake" /></a>
 
 <br/>
 
