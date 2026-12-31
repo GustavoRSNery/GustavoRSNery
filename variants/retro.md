@@ -40,7 +40,7 @@
 
 <h2><img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/thinking-smile.gif" width="38" alt="" /> ▒▒ FICHA DE PERSONAGEM ▒▒ <img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/msn/lightning.gif" width="38" alt="" /></h2>
 
-<img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/oldschool/ficha.svg" width="820" alt="Ficha de personagem estilo D&amp;D no prompt de comando" />
+<img src="https://raw.githubusercontent.com/GustavoRSNery/GustavoRSNery/main/assets/oldschool/ficha.svg?v=2" width="820" alt="Ficha de personagem estilo D&amp;D no prompt de comando" />
 
 <hr/>
 
